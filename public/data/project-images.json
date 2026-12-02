@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-08-11T15:42:30.964Z",
+  "generatedAt": "2026-12-02T12:01:55.418Z",
   "sourceLabel": "Digital Futures",
-  "projectCount": 35,
-  "imageCount": 178,
-  "videoCount": 42,
+  "projectCount": 33,
+  "imageCount": 168,
+  "videoCount": 39,
   "projects": [
     {
       "id": 5121,
@@ -445,74 +445,6 @@
           "source": "document",
           "kind": "image",
           "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/4772/3.haspreviewThumbnailVersion/TacTile%20Hero%20Image.png"
-        },
-        {
-          "filename": "Khurana_Aranya_2025_MDES_DIGF_Family_Photo.png",
-          "url": "https://openresearch.ocadu.ca/id/eprint/4772/25/Khurana_Aranya_2025_MDES_DIGF_Family_Photo.png",
-          "mimeType": "image/png",
-          "source": "document",
-          "kind": "image",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/4772/25.haspreviewThumbnailVersion/Khurana_Aranya_2025_MDES_DIGF_Family_Photo.png"
-        }
-      ]
-    },
-    {
-      "id": 4751,
-      "title": "The Elastic Self, A Loving Woman",
-      "year": 2025,
-      "creatorNames": [
-        "Pranya Gulati"
-      ],
-      "images": [
-        {
-          "filename": "A Loving Woman at DFX 2025.mp4",
-          "url": "https://openresearch.ocadu.ca/id/eprint/4751/11/A%20Loving%20Woman%20at%20DFX%202025.mp4",
-          "mimeType": "video/mp4",
-          "source": "document",
-          "kind": "video",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/4751/11.haspreviewThumbnailVersion/A%20Loving%20Woman%20at%20DFX%202025.mp4"
-        }
-      ]
-    },
-    {
-      "id": 4728,
-      "title": "TinkerPod: An open-source hardware platform for makers",
-      "year": 2025,
-      "creatorNames": [
-        "Juan Martin Sulca Coral"
-      ],
-      "images": [
-        {
-          "filename": "finalFinalVideo.mp4",
-          "url": "https://openresearch.ocadu.ca/id/eprint/4728/2/finalFinalVideo.mp4",
-          "mimeType": "video/mp4",
-          "source": "document",
-          "kind": "video",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/4728/2.haspreviewThumbnailVersion/finalFinalVideo.mp4"
-        },
-        {
-          "filename": "FamilyPhoto.jpg",
-          "url": "https://openresearch.ocadu.ca/id/eprint/4728/3/FamilyPhoto.jpg",
-          "mimeType": "image/jpeg",
-          "source": "document",
-          "kind": "image",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/4728/3.haspreviewThumbnailVersion/FamilyPhoto.jpg"
-        },
-        {
-          "filename": "20250312-IMG_8983.jpg",
-          "url": "https://openresearch.ocadu.ca/id/eprint/4728/4/20250312-IMG_8983.jpg",
-          "mimeType": "image/jpeg",
-          "source": "document",
-          "kind": "image",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/4728/4.haspreviewThumbnailVersion/20250312-IMG_8983.jpg"
-        },
-        {
-          "filename": "TinkerPod process.mp4",
-          "url": "https://openresearch.ocadu.ca/id/eprint/4728/16/TinkerPod%20process.mp4",
-          "mimeType": "video/mp4",
-          "source": "document",
-          "kind": "video",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/4728/16.haspreviewThumbnailVersion/TinkerPod%20process.mp4"
         }
       ]
     },
@@ -914,30 +846,6 @@
           "source": "document",
           "kind": "image",
           "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/2496/10.haspreviewThumbnailVersion/AlRabbaa_MRsive_02.png"
-        },
-        {
-          "filename": "AlRabbaa_MRsive_03.png",
-          "url": "https://openresearch.ocadu.ca/id/eprint/2496/11/AlRabbaa_MRsive_03.png",
-          "mimeType": "image/png",
-          "source": "document",
-          "kind": "image",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/2496/11.haspreviewThumbnailVersion/AlRabbaa_MRsive_03.png"
-        },
-        {
-          "filename": "AlRabbaa_MRsive_04.png",
-          "url": "https://openresearch.ocadu.ca/id/eprint/2496/12/AlRabbaa_MRsive_04.png",
-          "mimeType": "image/png",
-          "source": "document",
-          "kind": "image",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/2496/12.haspreviewThumbnailVersion/AlRabbaa_MRsive_04.png"
-        },
-        {
-          "filename": "AlRabbaa_MRsive_05.png",
-          "url": "https://openresearch.ocadu.ca/id/eprint/2496/13/AlRabbaa_MRsive_05.png",
-          "mimeType": "image/png",
-          "source": "document",
-          "kind": "image",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/2496/13.haspreviewThumbnailVersion/AlRabbaa_MRsive_05.png"
         }
       ]
     },
@@ -949,14 +857,6 @@
         "Kristy Boyce"
       ],
       "images": [
-        {
-          "filename": "IMG_0027.jpg",
-          "url": "https://openresearch.ocadu.ca/id/eprint/2616/5/IMG_0027.jpg",
-          "mimeType": "image/jpeg",
-          "source": "document",
-          "kind": "image",
-          "thumbnailUrl": "https://openresearch.ocadu.ca/id/eprint/2616/5.haspreviewThumbnailVersion/IMG_0027.jpg"
-        },
         {
           "filename": "_DSC4883.jpg",
           "url": "https://openresearch.ocadu.ca/id/eprint/2616/6/_DSC4883.jpg",
